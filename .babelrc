@@ -1,0 +1,14 @@
+{
+    "presets": [
+        "./tools/es2015Preset",
+        "@babel/preset-typescript"
+    ],
+    "env": {
+        "cjs": {
+            "plugins": ["add-module-exports"]
+        }
+    },
+    "plugins": [
+        "@babel/plugin-transform-runtime"
+    ]
+}
